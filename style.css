@@ -30,7 +30,7 @@ body { font-family: Arial, sans-serif; background: #EAEDED; font-size: 14px; }
   max-width: 1500px;
   margin: 0 auto;
 } 
-.nav-logo {
+.nav-logo { 
   display: flex;
   align-items: center;
   text-decoration: none;
