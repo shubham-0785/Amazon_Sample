@@ -92,7 +92,7 @@ function addToCart(id) {
   // Button feedback 
   const btn = document.getElementById('btn-' + id);
   if (btn) {
-    btn.textContent = '✓ Added';
+    btn.textContent = '✓ Added'; Update
     btn.classList.add('added'); 
     setTimeout(() => {
       btn.textContent = 'Add to Cart';
