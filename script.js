@@ -89,7 +89,7 @@ function addToCart(id) {
   updateCartUI();
   showToast(`✅ "${p.name.substring(0, 28)}..." added to cart`);
 
-  // Button feedback
+  // Button feedback 
   const btn = document.getElementById('btn-' + id);
   if (btn) {
     btn.textContent = '✓ Added';
