@@ -93,7 +93,7 @@ function addToCart(id) {
   const btn = document.getElementById('btn-' + id);
   if (btn) {
     btn.textContent = '✓ Added';
-    btn.classList.add('added');
+    btn.classList.add('added'); 
     setTimeout(() => {
       btn.textContent = 'Add to Cart';
       btn.classList.remove('added');
