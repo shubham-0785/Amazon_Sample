@@ -84,7 +84,7 @@ populate('recentRow',      allProducts.slice(15, 20), true);
 function addToCart(id) {
   const p = allProducts.find(x => x.id === id) || searchIndex.find(x => x.id === id);
   if (!p) return;
-  cart[id] = cart[id] || { ...p, qty: 0 };
+  cart[id] = cart[id] || { ...p, qty: 0 }; 
   cart[id].qty++;
   updateCartUI();
   showToast(`✅ "${p.name.substring(0, 28)}..." added to cart`);
