@@ -215,6 +215,7 @@ function doSearch() {
   if (val) { showToast('🔍 Searching for "' + val + '"...'); }
 }
 
+
 // ===================== TOAST =====================
 let toastTimer;
 function showToast(msg) {
