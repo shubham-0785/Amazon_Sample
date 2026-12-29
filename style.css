@@ -42,7 +42,7 @@ body { font-family: Arial, sans-serif; background: #EAEDED; font-size: 14px; }
 .nav-logo:hover { border-color: white; }
 .nav-logo img { width: 90px; margin-top: 4px; filter: brightness(0) invert(1); } 
 .nav-logo-text { font-size: 24px; font-weight: bold; letter-spacing: -1px; }
-.nav-logo-text span { color: var(--amazon-orange); }
+.nav-logo-text span { color: var(--amazon-orange); } 
 .nav-logo-suffix { font-size: 10px; color: var(--amazon-orange); align-self: flex-end; margin-bottom: 3px; }
 
 .nav-deliver { font-size: 12px; color: #ccc; cursor: pointer; padding: 4px 6px; border: 2px solid transparent; border-radius: 2px; }
